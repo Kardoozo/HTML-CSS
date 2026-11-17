@@ -1,0 +1,47 @@
+@charset "UT-8";
+/*mobile First*/
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1em;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+html{
+    
+    height: 100vh;
+}
+
+body{
+    background-color: black;
+    background-repeat: no-repeat;
+    background-image: url(../back-phone.jpg);
+    background-size: cover;
+    background-position: center center;
+}
+
+main{
+    background-color: rgba(255, 255, 255, 0.76);
+    width: 80vw;
+    margin: auto;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 10px;
+}
+h1{
+    text-align: center;
+    font-size: 2em;
+    text-shadow: 3px 2px 5px black;
+    color: white;
+}
+
+img{
+    display: block;
+    margin: auto;
+}
+
+img#iphone{display: block;}
+img#tablet{display: none;}
+img#print{display: none;}
+img#pc{display: none;}
+img#tv{display: none;}

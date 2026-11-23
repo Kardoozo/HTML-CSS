@@ -1,0 +1,34 @@
+@charset "UTF-8";
+
+/*todas as demais mídias */
+
+/*typical Device Breakpoints
+----------------------------
+Telas pequenas: até 600px
+Celular: 600px até 768px
+Tablet: 769px até 992px
+Desktop: 992px até 1200px
+Grande Telas: acima de 1200px
+------------------------------  */
+
+@media screen  and (min-width: 768px){
+    #menu{
+        display: none;
+    }
+
+    menu{
+        display: block;
+    }
+
+    menu > ul > li {
+        display: inline-block;
+    }
+
+    main{
+        width: 741px;
+    }
+} 
+    
+
+
+

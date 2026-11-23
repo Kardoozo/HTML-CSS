@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>site Media Query</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+</head>
+<body>
+    <header>
+<h1>SOBRE MEDIA QUERY</h1>
+
+        <span id="menu" class="material-symbols-outlined" onclick="clickMenu()">menu</span>
+    
+        <menu id="list">
+            <ul>
+                <li> <a href="#">Opção 1</a></li>
+                <li> <a href="#">Opção 2</a></li>
+                <li> <a href="#">Opção 3</a></li>
+                <li> <a href="#">Opção 4</a></li>
+            </ul>
+        </menu>
+    </header>
+    <main>
+        <article>
+            <h2>A importância do Design Responsivo</h2>
+
+            <p>A tecnologia está cada vez mais presente em nosso cotidiano. Atualmente, utilizamos diversos dispositivos para acessar a internet, como <span style=" color: cornflowerblue;">computadores</span>, <span style=" color: cornflowerblue;">notebooks</span>, <span style=" color: cornflowerblue;">tablets</span> e <span style=" color: cornflowerblue;">smartphones</span>. Por isso, desenvolver sites que se adaptem a diferentes tamanhos de tela se tornou <span style="color: crimson;">essencial</span>.</p>
+
+            <H2>O que é responsividade?</H2>
+
+            <p>O design responsivo é uma técnica de desenvolvimento web que permite que um site se <span style="color: cornflowerblue;">ajuste automaticamente ao tamanho da tela do dispositivo</span> utilizado pelo visitante.
+
+            Com o auxílio do <span style="color: rgb(255, 153, 0);">HTML</span> e <span style="color: rgb(0, 0, 202);">CSS</span>, podemos organizar os elementos da página para proporcionar uma experiência agradável, independentemente da resolução da tela.</p>
+
+            <h2>Para que servem as Media Queries?</h2>
+
+            <p>As Media Queries são recursos do CSS que permitem aplicar estilos diferentes de acordo com as características do dispositivo, principalmente a largura da tela.
+
+            Por exemplo, podemos utilizar uma Media Query para modificar o tamanho dos textos, reorganizar menus, alterar imagens e ajustar o espaçamento dos elementos.</p>
+            <h2>A importância da experiência do usuário</h2>
+            <p>Um site bem desenvolvido precisa ser fácil de navegar e apresentar suas informações de maneira organizada.
+
+            Quando uma página não é responsiva, <span style="color: cornflowerblue;">o visitante pode encontrar dificuldades para visualizar conteúdos</span>, acessar menus e utilizar funcionalidades.
+
+            Por isso, o desenvolvimento responsivo é uma das <span style="color: crimson;">principais</span> práticas utilizadas atualmente na criação de páginas web.</p>
+
+            <h2>Conclusão</h2>
+            <p>Aprender responsividade é um passo importante para qualquer pessoa que deseja trabalhar com desenvolvimento web. Dominar conceitos como <span style="color: cornflowerblue;">Flexbox</span>, <span style="color: cornflowerblue;">Grid</span> e<span style="color: cornflowerblue;"> Media Queries</span> permite criar páginas mais modernas, organizadas e acessíveis.</p>
+        </article>
+    </main>
+
+    <script>
+        function clickMenu(){
+            if (list.style.display == 'block'){
+                list.style.display = 'none';
+            } else {
+                list.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>

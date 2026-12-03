@@ -6,24 +6,43 @@
     <title>FLEX BOX</title>
 
     <style>
+        /*
+        flex-nowrap = ele encurta os itens para caber na linha.
+        flex-wrap = ele quebra os itens para caber na linha.
+        flex-wrap: wrap-reverse = ele quebra os itens para caber na linha, mas inverte a ordem dos itens.
+
+        flex-direction: row = os itens ficam na horizontal.
+        flex-direction: row-reverse = os itens ficam na horizontal, mas inverte a ordem dos itens.
+        
+        flex-direction: column = os itens ficam na vertical.
+        flex-direction: column-reverse = os itens ficam na vertical, mas inverte a ordem dos itens.
+
+        
+        */
         div.conteiner{
-            background-color: cadetblue;
+            background-color: rgb(95, 180, 102);
 
             display: flex;
-            
+            flex-wrap: nowrap;
+            flex-direction: row-reverse;
+            width: 100px;
+            height: 100px;
 
-            flex-flow: row wrap-reverse;
+            position: absolute;
+            top: 50%;
+            left: 50%;
 
+            transform: translate(-50%, -50%);
            
         }
 
         div.item{
+            color: rgb(255, 242, 242);
+            position: relative;
             padding: 10px;
-            background-color: burlywood;
+            background-color: rgb(97, 139, 253);
             border: 1px solid black;
             text-align: center;
-            flex: auto;
-            
         }
     </style>
 </head>
@@ -32,6 +51,7 @@
         <div class="item">Exemplo de Bloco A</div>
         <div class="item">Exemplo de Bloco B</div>
         <div class="item">Exemplo de Bloco C</div>
+        <div class="item">Exemplo de Bloco D</div>
         <div class="item">Exemplo de Bloco E</div>
         <div class="item">Exemplo de Bloco F</div>
         <div class="item">Exemplo de Bloco G</div>

@@ -7,17 +7,21 @@
 
     <style>
         div.conteiner{
+            height: 400px;
             background-color: cadetblue;
-
             display: flex;
+            flex-flow: row  nowrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            align-content: stretch;
         }
 
         div.item{
+            padding: 20px;
             background-color: burlywood;
             border: 1px solid black;
             text-align: center;
-
-            flex: auto;
+            height: 100px;
         }
     </style>
 </head>
@@ -26,9 +30,13 @@
         <div class="item">A</div>
         <div class="item">B</div>
         <div class="item">C</div>
+        <div class="item">D</div>
         <div class="item">E</div>
         <div class="item">F</div>
         <div class="item">G</div>
+        <div class="item">H</div>
+        <div class="item">I</div>
+        
     </div>
 </body>
 </html>

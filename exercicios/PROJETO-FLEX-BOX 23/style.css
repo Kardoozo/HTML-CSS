@@ -1,1 +1,44 @@
 @charset "UTF-8";
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+footer{
+    background-color: black;
+    color: aliceblue;
+}
+
+footer > img{
+    display: block;
+    margin: auto;
+    width: 90vw;
+}
+
+footer > h1 {
+    text-align: center;
+}
+
+footer > p{
+    text-align: center;
+    font-style: italic;
+}
+
+iframe{
+    display: block;
+    margin: auto;
+    width: 90vw;
+    height: 100vh;
+    padding-bottom: 10px;
+}
+
+div.bonus{
+    background-color: black;
+    color: aliceblue;
+}
+
+div.bonus > h1{
+    text-align: center;
+} 

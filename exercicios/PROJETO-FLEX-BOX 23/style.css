@@ -5,6 +5,226 @@
     padding: 0;
     box-sizing: border-box;
 }
+@import url('https://fonts.googleapis.com/css2?family=Birthstone&display=swap');
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.1em;
+    line-height: 1.6em;
+    width: 98vw;
+    height: 100vh;
+}
+h1{
+    padding: 5px;
+    text-align: center;
+}
+
+section.conteiner1{
+    display: flex;
+    flex-flow: column nowrap;
+    
+}
+
+article.text-media{
+    text-indent: 20px;
+    text-align: justify;
+    line-height: 2.1em;
+    padding: 10px;
+
+
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+
+article > div.texto1{
+    flex:  1 1 800px;
+}
+
+
+article > div.imagem1{
+    flex: 1 0 500px;
+}
+
+div.imagem1 img{
+    padding: 5px;
+    display: block;
+    margin: auto;
+    width: 650px;
+}
+section.conteiner2{
+    line-height: 2.1em;
+    padding-left: 10px;
+    text-indent: 20px;
+    text-align: justify;
+    padding-top: 10px;
+
+
+
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+article.texto-media2{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+
+article >  div.texto2{
+    flex: 1 1 800px;
+}
+
+article > div.imagem2{
+    flex: 1 0 300px;
+    
+   
+
+}
+
+div.imagem2 img{
+    display: block;
+    margin: auto;
+    width: 650px;
+}
+
+
+
+
+section.conteiner3{
+    line-height: 2.1em;
+    padding-left: 10px;
+    text-indent: 20px;
+    text-align: justify;
+    padding-top: 10px;
+
+
+
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+article.texto-media3{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+
+article >  div.texto3{
+    flex: 1 1 800px;
+}
+
+article > div.imagem3{
+    flex: 1 0 300px;
+    
+   
+
+}
+
+div.imagem3 img{
+    display: block;
+    margin: auto;
+    width: 650px;
+    
+}
+
+
+
+section.conteiner4{
+    line-height: 2.1em;
+    padding-left: 10px;
+    text-indent: 20px;
+    text-align: justify;
+    padding-top: 10px;
+
+    display: flex;
+    flex-flow: column nowrap;
+    
+}
+
+article.texto-media4{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+
+article >  div.texto4{
+    flex: 1 1 800px;
+}
+
+article > div.imagem4{
+    flex: 1 0 300px;
+}
+
+div.imagem4 img{
+    display: block;
+    margin: auto;
+    width: 650px;
+}
+
+section.conteiner5{
+    line-height: 2.1em;
+    padding-left: 10px;
+    text-indent: 20px;
+    text-align: justify;
+    padding-top: 10px;
+
+    display: flex;
+    flex-flow: column nowrap;
+    
+}
+
+article.texto-media5{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+
+article >  div.texto5{
+    flex: 1 1 800px;
+}
+
+article > div.imagem5{
+    flex: 1 0 300px;
+}
+
+div.imagem5 img{
+    display: block;
+    margin: auto;
+    width: 650px;
+}
+
+section.conteiner6{
+    line-height: 2.1em;
+    padding-left: 10px;
+    text-indent: 20px;
+    text-align: justify;
+    padding-top: 10px;
+
+    display: flex;
+    flex-flow: column nowrap;
+    
+}
+
+article.texto-media6{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+
+article >  div.texto6{
+    flex: 1 1 800px;
+}
+
+article > div.imagem6{
+    flex: 1 0 300px;
+}
+
+div.imagem6 img{
+    display: block;
+    margin: auto;
+    width: 650px;
+}
+
 
 footer{
     background-color: black;
@@ -15,23 +235,28 @@ footer > img{
     display: block;
     margin: auto;
     width: 90vw;
+
+    flex:  1 1 500px;
 }
 
 footer > h1 {
     text-align: center;
 }
 
+
 footer > p{
+    font-family: "Birthstone";
     text-align: center;
     font-style: italic;
 }
-
-iframe{
+iframe {
     display: block;
     margin: auto;
-    width: 90vw;
-    height: 100vh;
-    padding-bottom: 10px;
+    width: 100%;
+    max-width: 900px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    
 }
 
 div.bonus{
